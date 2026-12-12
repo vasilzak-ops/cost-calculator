@@ -1,0 +1,15 @@
+{
+  "name": "cost-calculator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Калькулятор себестоимости продукции с локальной базой SQLite",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test tests/"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}
